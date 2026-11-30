@@ -1,0 +1,28 @@
+/* SP Color Studio — responsive */
+@media (max-width: 900px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .feature-grid{grid-template-columns:1fr 1fr}
+  .sim-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 600px){
+  body{font-size:15px}
+  h1{font-size:1.6rem}
+  .hero h1{font-size:1.8rem}
+  .hero{padding:28px 0 20px}
+  .grid2,.grid3,.feature-grid,.sim-grid{grid-template-columns:1fr}
+  .swatch-grid{grid-template-columns:repeat(5,1fr);gap:6px}
+  .swatch .chip{height:52px}
+  .swatch .hex{font-size:.68rem;padding:6px 2px}
+  .swatch .hex small{display:none}
+  .header-inner{gap:10px;padding:10px 16px}
+  .main-nav{margin-left:0}
+  .main-nav a{padding:7px 9px;font-size:.88rem}
+  .panel{padding:16px}
+  .ratio-big{font-size:2rem}
+  .big-swatch{height:88px}
+  .footer-grid{grid-template-columns:1fr}
+  .saved-item .mini-row{flex-basis:110px}
+  .picker-row{gap:10px}
+}
