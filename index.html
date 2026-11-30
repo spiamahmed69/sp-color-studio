@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colour Picker, Palette Generator &amp; Contrast Checker | SP Color Studio — SP Siam Ahmed Project</title>
+<meta name="description" content="Pick any colour, convert HEX, RGB and HSL, build 5-colour palettes, gradients and WCAG contrast checks — free in your browser. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-color-studio/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Colour Picker, Palette Generator &amp; Contrast Checker | SP Color Studio — SP Siam Ahmed Project">
+<meta property="og:description" content="Pick colours, build palettes, gradients and WCAG contrast checks in your browser — free, no sign-up. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-color-studio/">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-color-studio/favicon.svg">
+<meta property="og:site_name" content="SP Color Studio">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Colour Picker, Palette Generator &amp; Contrast Checker | SP Color Studio">
+<meta name="twitter:description" content="HEX, RGB and HSL in sync, 5-colour palettes, gradients and WCAG contrast checks — free in your browser.">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"SP Color Studio","url":"https://spiamahmed69.github.io/sp-color-studio/","description":"Pick any colour, convert HEX, RGB and HSL, generate 5-colour palettes, build gradients, check WCAG contrast and simulate colour blindness — free in the browser.","applicationCategory":"DesignApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spiamahmed69.github.io/sp-color-studio/"}]}]}</script>
+</head>
+<body>
+<div class="spectrum-bar" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to the colour studio</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18c-1.5 0-2-1-1.5-2.5.5-1.5 2-2 2-3.5S10 12 8 12H5.5A9 9 0 0 1 12 3z" fill="#fff" stroke="none" opacity=".9"/><circle cx="9" cy="10" r="1" fill="#14213D"/><circle cx="14" cy="8" r="1" fill="#14213D"/><circle cx="15" cy="13" r="1" fill="#14213D"/></svg></span><span><b>SP Color Studio</b><span>Pick · Palette · Contrast</span></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" aria-current="page">Studio</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html">FAQ</a><a href="developer.html">Developer</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+<p class="eyebrow">Design tool · Colour · A Nlith Agency project</p>
+<h1>Every colour you need, worked out properly</h1>
+<p class="lead">Pick a colour once and SP Color Studio keeps HEX, RGB and HSL in sync, builds a five-colour palette from real hue maths, checks WCAG contrast honestly, and shows how your colours look to colour-blind readers. Everything runs in your browser — nothing is uploaded.</p>
+</div><div class="hero-card" aria-label="Example palette">
+<div class="swatch-row"><span style="background:#E63946"></span><span style="background:#F4A261"></span><span style="background:#E9C46A"></span><span style="background:#2A9D8F"></span><span style="background:#14213D"></span></div>
+<p style="margin:0 0 6px"><code>#E63946</code> <code>#F4A261</code> <code>#E9C46A</code></p>
+<p style="margin:0 0 6px"><code>#2A9D8F</code> <code>#14213D</code></p>
+<span class="tag">Analogous palette · click any swatch to copy</span>
+</div></div></div></section>
+
+<div class="wrap">
+<div class="notice" id="notice" role="status" hidden></div>
+
+<section class="panel" aria-labelledby="picker-h">
+<h2 id="picker-h">Colour picker</h2>
+<p class="sub">Edit any field — the colour input, HEX, RGB or HSL — and the rest update instantly.</p>
+<div class="picker-row">
+<div class="field" style="margin:0"><label for="pickerColor">Pick a colour</label><input type="color" id="pickerColor" value="#E63946"></div>
+<div class="field" style="flex:1;min-width:140px;margin:0"><label for="hexInput">HEX</label><input type="text" id="hexInput" value="#E63946" spellcheck="false"></div>
+<div class="field" style="flex:1;min-width:160px;margin:0"><label for="rgbInput">RGB</label><input type="text" id="rgbInput" value="rgb(230, 57, 70)" spellcheck="false"></div>
+<div class="field" style="flex:1;min-width:160px;margin:0"><label for="hslInput">HSL</label><input type="text" id="hslInput" value="hsl(354, 79%, 56%)" spellcheck="false"></div>
+</div>
+<div style="margin-top:16px">
+<div class="big-swatch" id="bigSwatch"><span id="swatchHexLabel">#E63946</span><span id="swatchRgbLabel">rgb(230, 57, 70)</span><button type="button" class="copy-btn" id="copyHexBtn">Copy HEX</button></div>
+</div>
+<div class="btn-row">
+<button type="button" class="btn secondary" id="copyRgbBtn">Copy RGB</button>
+<button type="button" class="btn secondary" id="copyHslBtn">Copy HSL</button>
+<button type="button" class="btn ghost" id="randomBtn">Random colour</button>
+</div>
+</section>
+
+<section class="panel" id="paletteSection" aria-labelledby="palette-h">
+<h2 id="palette-h">Palette generator</h2>
+<p class="sub"><span id="paletteSchemeLabel">Analogous</span> palette from base <span class="mono" id="paletteBaseLabel">#E63946</span> — click any swatch to copy its HEX.</p>
+<fieldset style="border:0;padding:0;margin:0 0 6px">
+<legend style="font-weight:800;margin-bottom:8px">Palette scheme</legend>
+<div class="seg" role="group" aria-label="Palette scheme">
+<label><input type="radio" name="scheme" value="monochromatic"><span>Monochromatic</span></label>
+<label><input type="radio" name="scheme" value="analogous" checked><span>Analogous</span></label>
+<label><input type="radio" name="scheme" value="complementary"><span>Complementary</span></label>
+<label><input type="radio" name="scheme" value="triadic"><span>Triadic</span></label>
+<label><input type="radio" name="scheme" value="split-complementary"><span>Split-complementary</span></label>
+</div>
+</fieldset>
+<div class="swatch-grid" id="paletteGrid"></div>
+<div class="btn-row">
+<button type="button" class="btn secondary" id="shufflePaletteBtn">Regenerate palette</button>
+<button type="button" class="btn ghost" id="useFirstBtn">Use first colour as base</button>
+</div>
+<div class="grid2" style="margin-top:18px">
+<div class="field" style="margin:0"><label for="paletteName">Save this palette as</label><input type="text" id="paletteName" placeholder="e.g. My website colours" maxlength="60"></div>
+<div class="field" style="margin:0"><label>&nbsp;</label><button type="button" class="btn" id="savePaletteBtn">Save palette</button></div>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="gradient-h">
+<h2 id="gradient-h">Gradient builder</h2>
+<p class="sub">Pick two or three colours and an angle — the preview and the CSS update live.</p>
+<div class="grid3">
+<div class="field"><label for="gradColor1">Colour 1</label><input type="color" id="gradColor1" value="#E63946"></div>
+<div class="field"><label for="gradColor2">Colour 2</label><input type="color" id="gradColor2" value="#2A9D8F"></div>
+<div class="field"><label for="gradColor3">Colour 3 <span class="hint">(optional)</span></label><div style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="gradColor3Enabled" style="width:auto"><input type="color" id="gradColor3" value="#E9C46A" disabled></div></div>
+</div>
+<div class="field"><label for="gradAngle">Angle: <span id="gradAngleLabel">90°</span></label><input type="range" id="gradAngle" min="0" max="360" value="90"></div>
+<div class="gradient-preview" id="gradientPreview" role="img" aria-label="Gradient preview"></div>
+<div class="code-box" id="gradientCode">background: linear-gradient(90deg, #E63946, #2A9D8F);</div>
+<div class="btn-row">
+<button type="button" class="btn secondary" id="copyGradientBtn">Copy CSS</button>
+<button type="button" class="btn ghost" id="swapGradientBtn">Swap colours</button>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="contrast-h">
+<h2 id="contrast-h">Contrast checker</h2>
+<p class="sub">WCAG contrast ratio, calculated with the official relative-luminance formula. Pass means the text is readable at that level — nothing is rounded up.</p>
+<div class="grid2">
+<div class="field"><label for="fgColor">Text colour</label><div style="display:flex;gap:10px"><input type="color" id="fgColor" value="#14213D"><input type="text" id="fgHex" value="#14213D" spellcheck="false"></div></div>
+<div class="field"><label for="bgColor">Background colour</label><div style="display:flex;gap:10px"><input type="color" id="bgColor" value="#FFFFFF"><input type="text" id="bgHex" value="#FFFFFF" spellcheck="false"></div></div>
+</div>
+<div class="grid2" style="align-items:start">
+<div>
+<p class="ratio-big" id="contrastRatio">—</p>
+<p id="contrastSummary">Enter two valid HEX colours to check the contrast.</p>
+<table class="verdict-table"><thead><tr><th>WCAG level</th><th>Result</th></tr></thead><tbody id="verdictBody"></tbody></table>
+<div class="btn-row">
+<button type="button" class="btn secondary" id="copyRatioBtn">Copy result</button>
+<button type="button" class="btn ghost" id="swapContrastBtn">Swap colours</button>
+</div>
+</div>
+<div class="preview-text" id="contrastPreview">
+<p class="pv-normal" style="margin:0 0 10px">Normal text — this paragraph uses your two colours, so you can judge readability with your own eyes.</p>
+<p class="pv-large" style="font-size:1.5rem;font-weight:800;margin:0">Large text, 24px bold</p>
+</div>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="sim-h">
+<h2 id="sim-h">Colour blindness simulator</h2>
+<p class="sub">How your base colour and your current palette look with the three common types of colour vision deficiency. These are simulations using standard matrices — approximations, not a medical test.</p>
+<div class="sim-grid" id="simGrid"></div>
+<p style="color:var(--muted);font-size:.9rem;margin:12px 0 0">Matrices: Machado et al. (2009). If a palette relies only on red versus green to tell things apart, it will be hard to read for many people — the simulator shows you exactly where.</p>
+</section>
+
+<section class="panel" aria-labelledby="saved-h">
+<h2 id="saved-h">Saved palettes</h2>
+<p class="sub"><span id="savedCount">0 palettes saved</span> — stored in your browser only, on this device.</p>
+<ul class="saved-list" id="savedList"></ul>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<div class="btn-row">
+<button type="button" class="btn secondary" id="exportPalettesBtn">Export as JSON</button>
+<button type="button" class="btn ghost" id="importPalettesBtn">Import JSON</button>
+<button type="button" class="btn ghost" id="clearPalettesBtn">Delete all saved</button>
+</div>
+</section>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP Color Studio</h3><p>Pick colours, build palettes, gradients and WCAG contrast checks in your browser. Your colours never leave your device — nothing is uploaded.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Studio</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-color-studio">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="https://spiamahmed69.github.io/sp-color-studio/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-color-studio">github.com/spiamahmed69/sp-color-studio</a>.</p>
+</div></footer>
+<script src="js/modules/color.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
